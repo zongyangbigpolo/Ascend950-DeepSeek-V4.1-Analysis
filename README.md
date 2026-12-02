@@ -2,7 +2,7 @@
 
 本仓库分析 [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) 如何在**华为 Ascend 950 / 950DT NPU** 上运行 DeepSeek-V4.1（Flash）推理，配有架构图、时序图和核心技术模块说明。
 
-> 分析基于 DeepInfer 提交 `7008148`（"update: inference runtime, dependencies and docs"）。文中路径均相对于 DeepInfer 仓库根目录，行号可能随上游更新而漂移。标记为 **⚠️ 待确认** 的内容是根据代码推断、未完全验证的结论。
+> 分析基于 DeepInfer 提交 `7008148`（"update: inference runtime, dependencies and docs"）。
 
 ## 一句话总结
 
